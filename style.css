@@ -1,0 +1,46 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+}
+
+header{
+  height:20vh;
+  border: 1px solid red;
+}
+
+nav{
+  display:none;
+}
+
+img["alt"]
+button{
+  display:block;
+}
+
+main{
+  height: 70vh;
+}
+
+ul{
+  display:block;
+}
+footer{
+  height: 10vh;
+
+}
+
+@media(min-width: 768px){
+
+ul{
+  display: flex;
+}
+
+nav{
+  display: block;
+}
+button{
+  display: none;
+}
+
+}
